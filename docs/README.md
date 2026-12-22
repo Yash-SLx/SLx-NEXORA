@@ -1,61 +1,81 @@
 <div align="center">
 
-# Hi, I'm Yash Sonawane 👋
-### Computer Science Student | Software Developer
+# 🌍 SLx-NEXORA
 
-Building intelligent, scalable and user-centric
-solutions to real-world problems.
+### AI-Powered Landslide Prediction & Early Warning System
 
-[LinkedIn](https://www.linkedin.com/in/yashsonawane586/)
-• [Email](mailto:yashsonawane586@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=00BFFF&center=true&vCenter=true&width=700&lines=Predict+Landslides;Monitor+Environmental+Conditions;Intelligent+Early+Warning;Predict.+Alert.+Protect." />
+
+![Project](https://img.shields.io/badge/Project-SLx--NEXORA-blue)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-Enabled-green)
+![IoT](https://img.shields.io/badge/IoT-Integrated-orange)
+![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 📖 Overview
 
-- 🎓 Computer Science Student
-- 💻 Interested in Software and Web Development
-- 🤖 Exploring AI, Machine Learning and IoT
-- 🚀 Passionate about solving real-world problems
-- 🌱 Currently improving my development skills
+SLx-NEXORA is an AI-powered landslide risk prediction
+and early warning system designed to monitor environmental
+conditions, assess landslide risk and deliver timely alerts.
 
----
-
-## 🛠️ Tech Stack
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+The system integrates IoT sensors, LoRa communication,
+GIS, satellite data, weather data and machine learning.
 
 ---
 
-## 🚀 Featured Projects
+## 🎯 Objectives
 
-### 🌍 SLx-NEXORA
-AI-powered landslide risk prediction and early
-warning system integrating IoT, LoRa, GIS,
-satellite data and machine learning.
-
-[View Project](https://github.com/Yash-SLx/SLx-NEXORA)
-
-### 💻 Funngro Website
-Responsive two-page website developed using
-React and Tailwind CSS.
-
-[View Project](https://github.com/Yash-SLx/funngro-website)
+- Predict landslide risks using AI and ML.
+- Monitor environmental conditions.
+- Provide timely early warning alerts.
+- Visualize risk through a web dashboard.
+- Support disaster preparedness.
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Key Features
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yash-SLx&show_icons=true&theme=github_dark)
+- 🤖 AI-based risk prediction
+- 📡 IoT sensor integration
+- 🌐 LoRa communication
+- 🛰️ Satellite data integration
+- 🗺️ GIS-based risk mapping
+- 🌦️ Weather data analysis
+- 📊 Web monitoring dashboard
+- 🚨 Early warning alerts
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-SLx&layout=compact&theme=github_dark)
+---
 
+## 🛠️ Technology Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,react,js,html,css,arduino,git,github&perline=8"/>
+</p>
+
+- Artificial Intelligence & Machine Learning
+- ESP32 and IoT
+- LoRa Communication
+- GIS and Satellite Data
+- Weather Data
+- Web Dashboard
+
+---
+
+## 📂 Project Structure
+
+```text
+SLx-NEXORA/
+├── assests/
+├── backend/api/
+├── demo/
+├── docs/
+├── frontend/web-dashboard/
+├── gis/
+├── iot/Esp32/
+└── ml model/
 ---
 
 ## 🤝 Connect With Me
